@@ -1,6 +1,17 @@
-# Naeyon Tech — Company Profile
+<div align="center">
+
+# 🏢 Naeyon Tech — Company Profile
 
 **A responsive company website built with HTML, CSS, and JavaScript.**
+
+![HTML 5](https://img.shields.io/badge/HTML-5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C99500?style=flat&logo=javascript&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+
+</div>
+
+---
 
 This project presents a company through a landing page with services, portfolio imagery, team information, and contact sections. It is based on the Flexor Bootstrap template and is useful as a front-end customization and layout study.
 
